@@ -12,6 +12,6 @@
 * **Deployment:** Hosted on Vercel
 * Built by Adetoro Babatunde.
 
-🔗 Live site:https://flashnewsng.vercel.app/ 📦 Repository:github.com/Tunde99/FlashNews
+🔗 Live site:https://flashnewsng.vercel.app/ 📦 Repository:https://github.com/Tunde99/FlashNews
 
 

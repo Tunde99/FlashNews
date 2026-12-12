@@ -10,3 +10,8 @@
 ## Tech Stack
 * **Frontend:** HTML5, CSS3, JavaScript
 * **Deployment:** Hosted on Vercel
+* Built by Adetoro Babatunde.
+
+🔗 Live site:  📦 Repository:github.com/Tunde99/FlashNews
+
+my own repository:github.com/Tunde99/FlashNews
